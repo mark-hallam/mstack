@@ -32,6 +32,11 @@
       "when": "The person wants work to carry on in the background while they are away or asleep, within the usage they already pay for: a queue across every project on the cheapest fitting model, 15% of every usage window kept for them, drafts and side branches only, one morning digest. Also \"what did the crew finish\" and \"what is my usage\"."
     },
     {
+      "name": "fcp-editor",
+      "default": "On",
+      "when": "The person hands you footage and a goal on a Mac with Final Cut Pro (\"cut this talk to a 3 minute highlight with captions\"), asks to revise an edit (\"punchier opening\", \"go back to version 2\"), wants an edit in the style of an example, or wants to talk to their editor by voice. You write the cut; the open source fcpagent tool builds it in Final Cut Pro, exports it and makes previews."
+    },
+    {
       "name": "mstack",
       "default": "On",
       "when": "The person asks what is happening across their projects, wants a brief for another agent or a rules file for a project, switches a skill off or on, asks to \"review my skills\", or an mStack skill has just finished.",

@@ -137,6 +137,16 @@ away, or it cannot tell, it makes phone-readable copies (an HTML report becomes 
 light-theme screenshot; a local web app becomes desktop and phone screenshots), sends them into the chat,
 and puts the 3 to 5 key points in the message itself. Never just a path.
 
+### fcp-editor: edit video in Final Cut Pro by saying what you want
+
+Hand your agent a video and a goal ("a tight 60 second highlight with captions and a title") on a Mac with Final
+Cut Pro. Your agent reads the transcript and writes the cut, choosing whole sentences; the open source
+[fcpagent](https://github.com/mark-hallam/fcp-editor-agent) tool builds it as a real Final Cut Pro project, exports
+it, checks the file and makes a labelled contact sheet and a small preview to show you. Ask for changes ("punchier
+opening", "drop the second bit") and every change is a new version; earlier versions are kept and you can go back.
+It never touches your own libraries and never plays sound. There is also a small Mac app to talk or type to your
+editor, using the AI you already pay for.
+
 ## Numbers
 
 Only measured ones, each with its date and source in [docs/evidence.md](docs/evidence.md):
